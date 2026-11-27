@@ -67,6 +67,8 @@ All public RPCs are rate limited. If you need higher rate limits, consider the f
 
 ## Private RPC Providers
 
+For an app that reads past contract state on Andromeda (chain ID 1088), use the [Metis RPC plan directory](https://metis.chain.love/toolbox/apis) to compare the **Historical Data** and **Limitations** columns. Before choosing a plan, try the same read-only `eth_call` at `latest` and at a known block after the contract was deployed: a pruned node can answer the first call while no longer retaining state for the second.
+
 <Cards>
   <Card
     title="Nodies"
